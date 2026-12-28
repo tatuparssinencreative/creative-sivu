@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Tatu Pärssinen Creative</title>
+<meta name="description" content="Tatu Pärssinen, Helsingistä käsin toimiva videotuotannon, arkkitehtuurin ja musiikin ammattilainen.">
+<link rel="canonical" href="https://www.tatuparssinen.com/about">
+<meta property="og:site_name" content="Tatu Pärssinen Creative"><meta property="og:title" content="About — Tatu Pärssinen Creative">
+<meta property="og:url" content="https://www.tatuparssinen.com/about"><meta property="og:type" content="website">
+<meta property="og:description" content="Tatu Pärssinen, Helsingistä käsin toimiva videotuotannon, arkkitehtuurin ja musiikin ammattilainen.">
+<meta property="og:image" content="https://www.tatuparssinen.com/media/jako.png"><meta property="og:image:width" content="1500"><meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="media/favicon.png">
+<link rel="stylesheet" href="tyyli.css">
+</head>
+<body>
+<a class="ohita" href="#sisalto">Siirry sisältöön</a>
+<header><a class="logo" href="./"><img src="media/logo.png" alt="Tatu Pärssinen Creative" width="1000" height="227"></a>
+<button class="valikko" type="button" aria-label="Valikko" aria-expanded="false"><span></span><span></span></button>
+<nav><a href="./">Home</a><a href="about" aria-current=page>About</a><a href="contact">Contact</a></nav></header>
+<main id="sisalto">
+<div class="tekija"><div>
+<p>Olen Tatu Pärssinen, Helsingistä käsin toimiva videotuotannon, arkkitehtuurin ja musiikin ammattilainen. Olen koulutukseltani arkkitehti ja minulla on monipuolinen tausta videotuottajana, freelancer-muusikkona eri kokoonpanoissa sekä yli 15 vuoden ura arkkitehtina lukuisissa suunnittelukilpailutiimeissä sekä projektiarkkitehdin tehtävissä.</p>
+<p>Työkokemus:</p>
+<p>Tuottajana ja kuvaajana lukuisissa videotuotannoissa vuodesta 2015</p>
+<ul><li><a href="https://www.youtube.com/channel/UCoyNqPi9e4TYD8eRFz2VwPg" target="_blank" rel="noopener">arkkitehtuurivideoita</a> ja <a href="https://www.youtube.com/playlist?list=PLhGC8XrCXAE_T-jYKdgCFVShrOCIL__Fy" target="_blank" rel="noopener">taiteen kuvausta</a></li>
+<li>monikameratuotantoja <a href="https://youtu.be/vQkKC62tpyk" target="_blank" rel="noopener">konserteista</a> ja <a href="https://youtu.be/p7KJPTLtqIo" target="_blank" rel="noopener">studiolive-esityksistä</a></li>
+<li>lyhyitä luontodokumentteja, mm. <a href="https://youtu.be/Htffno42AG4" target="_blank" rel="noopener">Ylelle lunastettu</a></li>
+<li>haastattelu- ja mainosvideoita mm. <a href="https://youtu.be/Ag36tDD8k2I" target="_blank" rel="noopener">Aalto Arts Books</a>, <a href="https://www.youtube.com/watch?v=XpJr4H-EpPk&amp;list=PLbAVh6G-bjIQEXwHO-H04HV9o_3b5ffPs" target="_blank" rel="noopener">Sihi Cymbals</a>, <a href="https://www.youtube.com/channel/UC0WFBvq7IT_E3mGBnfiJvNg/videos" target="_blank" rel="noopener">MRM-youtubekanava</a></li></ul>
+<p>Arkkitehdin työt Suomessa ja Tanskassa 1999-2017</p>
+<ul><li>arkkitehdin ja projektiarkkitehdin työt sekä valokuvaus, visualisointi ja 3d-mallinnus, mm. Arkkitehdit FLN, Kirsti Sivén &amp; Asko Takala Arkkitehdit ja Bystrup Arkitekter (Copenhagen)</li>
+<li>palkintoja suunnittelukilpailuissa yksin ja työryhmissä</li></ul>
+<p>Freelancer-muusikko 1996-</p>
+<ul><li><a href="https://www.youtube.com/watch?v=gU-JOcCe118&amp;list=PLbAVh6G-bjIS9Yvf2v2eYid8Ngfvq3uNi" target="_blank" rel="noopener">esiintymisiä rumpalina</a> festivaaleilla, konserttisaleissa, ja eri tilaisuuksissa Suomessa ja ulkomailla (Saksa, Hollanti, Belgia, Viro, Sveitsi, Englanti)</li></ul>
+</div><div><img src="media/about.jpg" alt="Tatu Pärssinen kameran kanssa" width="1200" height="1200"></div></div>
+</main>
+<footer><div class="kolme"><div><p>Tatu Pärssinen Creative</p><p>y-tunnus 3497010-1</p></div>
+<div><a class="nappi ohut" href="contact">Ota yhteyttä!</a></div>
+<div><p><a href="mailto:info@tatuparssinen.com">info@tatuparssinen.com</a></p><p>040-1680078</p></div></div></footer>
+<script>
+document.querySelector('.valikko').onclick=function(){var a=document.body.classList.toggle('auki');this.setAttribute('aria-expanded',a)};
+(function(){var rauha=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tila(v){var s=v.paused;v.parentNode.classList.toggle('seis',s);v.nextElementSibling.textContent=s?'\u25B6':'\u275A\u275A'}
+function toista(v){if(!v.src)v.src=v.dataset.src;var p=v.play();if(p)p.catch(function(){tila(v)})}
+var o=new IntersectionObserver(function(l){l.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!rauha&&!v.kasin)toista(v)}else v.pause()})},{threshold:.2});
+document.querySelectorAll('.video video').forEach(function(v){v.onplay=v.onpause=function(){tila(v)};tila(v);o.observe(v);
+v.nextElementSibling.onclick=function(){if(v.paused){v.kasin=false;toista(v)}else{v.kasin=true;v.pause()}}})})();
+</script>
+</body>
+</html>

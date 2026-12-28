@@ -1,0 +1,66 @@
+@font-face{font-family:"PT Serif";src:url(fontit/ptserif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Marcellus;src:url(fontit/marcellus.woff2) format("woff2");font-display:swap}
+:root{--tausta:#ccc;--korostus:#ff491a;--reuna:4vw;--vali:11px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tausta);color:#000;font:16px/24px "PT Serif",Georgia,serif}
+img,video{display:block;width:100%;height:auto}
+a{color:var(--korostus);text-underline-offset:3px}
+p{margin:0 0 16px}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;margin:0}
+h1{font-size:calc(34px + 2.2vw);line-height:1.056;color:#282828;letter-spacing:-.01em}
+h2{font-size:calc(20.2px + .39vw);line-height:1.17;margin-bottom:14px}
+h3{font-size:calc(24px + .82vw);line-height:1.14;color:var(--korostus);margin-bottom:20px}
+.ohita{position:absolute;left:-999px}.ohita:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header{display:flex;justify-content:space-between;align-items:center;padding:28px var(--reuna);height:159px}
+.logo{width:454px;max-width:73vw;position:relative;z-index:3}
+nav{display:flex;gap:25px}
+nav a{color:#000;text-decoration:none;padding-bottom:2px;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:#000}
+.valikko{display:none}
+main{padding:0 var(--reuna)}
+.tunnus{font-style:italic;color:var(--korostus);max-width:682px;margin:0 0 14px 25.2%}
+@media(min-width:768px){.kolme .teksti h2{min-height:2.34em}}
+.kolme{display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--vali)}
+.kolme>section{display:contents}
+.kolme .video{grid-row:1}.kolme .teksti{grid-row:2;padding:82px 49px 0 0}
+.kolme section:nth-child(2) .teksti{padding-right:0}
+.video{position:relative;aspect-ratio:1;background:#111}
+.video video{height:100%;object-fit:cover}
+.video button{position:absolute;right:8px;bottom:8px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font:14px/36px sans-serif;padding:0;cursor:pointer;opacity:0;transition:opacity .2s}
+.video:hover button,.video button:focus-visible,.video.seis button{opacity:1}
+.esittely{padding-top:108px;align-items:start;text-align:center}
+.esittely img{width:286px;max-width:100%;margin:0 auto}
+.esittely div{max-width:286px;margin:0 auto}
+.esittely p{font-size:14.4px;line-height:21.6px;color:#282828;margin-bottom:30px}
+.nappi{display:block;width:100%;padding:20px 24px;border-radius:300px;border:1px solid var(--korostus);background:var(--korostus);color:#fff;text-align:center;text-decoration:none;line-height:22px}
+.nappi.ohut{background:none;border-color:#282828;color:#282828}
+.nappi:hover{opacity:.8}
+footer{padding:88px var(--reuna) 60px;text-align:center}
+footer .nappi{max-width:286px;margin:0 auto}
+.tekija{display:grid;grid-template-columns:435px 385px;column-gap:159px;padding-top:146px}
+.tekija ul{margin:0 0 16px;padding-left:40px}.tekija li{margin-bottom:8px}
+.tekija li:last-child{margin-bottom:40px}
+.yhteys{display:grid;grid-template-columns:484px 435px;column-gap:209px;padding-top:52px}
+.yhteys h1{margin-bottom:29px}.yhteys .kuva{padding-top:181px}
+.yhteys .nappi{display:inline-block;width:auto;padding:18px 32px;margin-top:24px}
+.yhteys .suoraan{color:#000}
+@media(max-width:1180px){.tekija,.yhteys{grid-template-columns:1fr 1fr;column-gap:6vw}}
+@media(max-width:767px){
+ :root{--reuna:6vw}
+ header{height:auto;padding:24px var(--reuna)}
+ .valikko{display:block;position:relative;z-index:3;width:36px;height:36px;border:0;background:none;padding:0;cursor:pointer}
+ .valikko span{position:absolute;left:0;right:0;height:1.5px;background:#000;transition:transform .2s,top .2s}
+ .valikko span:first-child{top:12px}.valikko span:last-child{top:23px}
+ .auki .valikko span{top:17px}.auki .valikko span:first-child{transform:rotate(45deg)}.auki .valikko span:last-child{transform:rotate(-45deg)}
+ nav{display:none}
+ .auki nav{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;position:fixed;inset:0;background:var(--tausta);z-index:2;font-size:24px;line-height:32px}
+ .auki{overflow:hidden}
+ .tunnus{margin:0 0 48px}
+ .kolme,.tekija,.yhteys{display:block}
+ .kolme>section{display:block}
+ .kolme .teksti,.kolme section:nth-child(2) .teksti{padding:56px 0 48px}
+ .esittely{padding-top:24px}.esittely h3{margin-top:32px}
+ .tekija,.yhteys{padding-top:32px}.yhteys .kuva{padding-top:56px}
+ footer{padding-top:64px}footer .kolme>*{margin-bottom:32px}
+}

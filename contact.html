@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Tatu Pärssinen Creative</title>
+<meta name="description" content="Ota yhteyttä: Tatu Pärssinen Creative, videotuotannot, Helsinki.">
+<link rel="canonical" href="https://www.tatuparssinen.com/contact">
+<meta property="og:site_name" content="Tatu Pärssinen Creative"><meta property="og:title" content="Contact — Tatu Pärssinen Creative">
+<meta property="og:url" content="https://www.tatuparssinen.com/contact"><meta property="og:type" content="website">
+<meta property="og:description" content="Ota yhteyttä: Tatu Pärssinen Creative, videotuotannot, Helsinki.">
+<meta property="og:image" content="https://www.tatuparssinen.com/media/jako.png"><meta property="og:image:width" content="1500"><meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="media/favicon.png">
+<link rel="stylesheet" href="tyyli.css">
+</head>
+<body>
+<a class="ohita" href="#sisalto">Siirry sisältöön</a>
+<header><a class="logo" href="./"><img src="media/logo.png" alt="Tatu Pärssinen Creative" width="1000" height="227"></a>
+<button class="valikko" type="button" aria-label="Valikko" aria-expanded="false"><span></span><span></span></button>
+<nav><a href="./">Home</a><a href="about">About</a><a href="contact" aria-current=page>Contact</a></nav></header>
+<main id="sisalto">
+<div class="yhteys"><div><h1>Ota yhteyttä</h1>
+<p>Jos olet kiinnostunut yhteistyöstä tai haluat lisätietoja, jätä viesti niin otan sinuun yhteyttä! Autan mielelläni toteuttamaan tarpeeseesi suunnitellun videotuotannon.</p>
+<p><a class="suoraan" href="mailto:info@tatuparssinen.com">info@tatuparssinen.com</a><br><a class="suoraan" href="tel:+358401680078">040-1680078</a></p>
+<a class="nappi" href="mailto:info@tatuparssinen.com?subject=Yhteydenotto%20kotisivulta">Kirjoita viesti</a>
+</div><div class="kuva"><img src="media/contact.jpg" alt="Kuvakooste videotuotannoista: arkkitehtuuria, luontoa ja rumpuja" width="1200" height="1200"></div></div>
+</main>
+<footer><div class="kolme"><div><p>Tatu Pärssinen Creative</p><p>y-tunnus 3497010-1</p></div>
+<div><a class="nappi ohut" href="contact">Ota yhteyttä!</a></div>
+<div><p><a href="mailto:info@tatuparssinen.com">info@tatuparssinen.com</a></p><p>040-1680078</p></div></div></footer>
+<script>
+document.querySelector('.valikko').onclick=function(){var a=document.body.classList.toggle('auki');this.setAttribute('aria-expanded',a)};
+(function(){var rauha=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tila(v){var s=v.paused;v.parentNode.classList.toggle('seis',s);v.nextElementSibling.textContent=s?'\u25B6':'\u275A\u275A'}
+function toista(v){if(!v.src)v.src=v.dataset.src;var p=v.play();if(p)p.catch(function(){tila(v)})}
+var o=new IntersectionObserver(function(l){l.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!rauha&&!v.kasin)toista(v)}else v.pause()})},{threshold:.2});
+document.querySelectorAll('.video video').forEach(function(v){v.onplay=v.onpause=function(){tila(v)};tila(v);o.observe(v);
+v.nextElementSibling.onclick=function(){if(v.paused){v.kasin=false;toista(v)}else{v.kasin=true;v.pause()}}})})();
+</script>
+</body>
+</html>
