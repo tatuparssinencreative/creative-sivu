@@ -19,7 +19,7 @@ nav a{color:#000;text-decoration:none;padding-bottom:2px;border-bottom:1px solid
 nav a:hover,nav a[aria-current]{border-color:#000}
 .valikko{display:none}
 main{padding:0 var(--reuna)}
-.tunnus{font-style:italic;color:var(--korostus);max-width:58%;margin:0 0 14px 25.2%}
+.tunnus{font-style:italic;color:var(--korostus);font-size:min(calc(20.2px + .39vw),3vw);white-space:nowrap;text-align:center;margin:0 0 14px}
 @media(min-width:768px){.kolme .teksti h2{min-height:2.34em}}
 .kolme{display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--vali)}
 .kolme>section{display:contents}
@@ -56,7 +56,7 @@ footer .nappi{max-width:286px;margin:0 auto}
  nav{display:none}
  .auki nav{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;position:fixed;inset:0;background:var(--tausta);z-index:2;font-size:24px;line-height:32px}
  .auki{overflow:hidden}
- .tunnus{max-width:none;margin:0 0 48px}
+ .tunnus{margin:0 0 32px}
  .kolme,.tekija,.yhteys{display:block}
  .kolme>section{display:block}
  .kolme .teksti,.kolme section:nth-child(2) .teksti{padding:56px 0 48px}
