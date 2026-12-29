@@ -12,14 +12,17 @@ h1{font-size:calc(34px + 2.2vw);line-height:1.056;color:#282828;letter-spacing:-
 h2{font-size:calc(20.2px + .39vw);line-height:1.17;margin-bottom:14px}
 h3{font-size:calc(24px + .82vw);line-height:1.14;color:var(--korostus);margin-bottom:20px}
 .ohita{position:absolute;left:-999px}.ohita:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
-header{display:flex;justify-content:space-between;align-items:center;padding:28px var(--reuna);height:159px}
-.logo{width:454px;max-width:73vw;position:relative;z-index:3}
+header{display:flex;align-items:center;padding:28px var(--reuna);height:159px}
+.logo{width:454px;max-width:73vw;margin-right:auto;position:relative;z-index:3}
 nav{display:flex;gap:25px}
+.kieli{order:1;display:flex;margin-left:25px;padding-left:14px;border-left:1px solid rgba(0,0,0,.35)}
+.kieli a{color:#000;text-decoration:none;padding:0 6px 3px;opacity:.55}.kieli a[aria-current],.kieli a:hover{opacity:1}.kieli a[aria-current]{text-decoration:underline;text-decoration-thickness:1px}
 nav a{color:#000;text-decoration:none;padding-bottom:2px;border-bottom:1px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:#000}
 .valikko{display:none}
 main{padding:0 var(--reuna)}
 .tunnus{font-style:italic;color:var(--korostus);font-size:min(calc(20.2px + .39vw),3vw);white-space:nowrap;text-align:center;margin:0 0 14px}
+:lang(en) .tunnus{font-size:min(calc(20.2px + .39vw),2.75vw)}
 @media(min-width:768px){.kolme .teksti h2{min-height:2.34em}}
 .kolme{display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--vali)}
 .kolme>section{display:contents}
@@ -49,6 +52,9 @@ footer .nappi{max-width:286px;margin:0 auto}
 @media(max-width:767px){
  :root{--reuna:6vw}
  header{height:auto;padding:24px var(--reuna)}
+ .logo{max-width:62vw}
+ .kieli{order:0;position:relative;z-index:3;margin:0 10px 0 0;padding:0;border:0}
+ .kieli a{opacity:1;padding:10px}.kieli a[aria-current]{display:none}
  .valikko{display:block;position:relative;z-index:3;width:36px;height:36px;border:0;background:none;padding:0;cursor:pointer}
  .valikko span{position:absolute;left:0;right:0;height:1.5px;background:#000;transition:transform .2s,top .2s}
  .valikko span:first-child{top:12px}.valikko span:last-child{top:23px}
