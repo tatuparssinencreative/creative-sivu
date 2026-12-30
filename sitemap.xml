@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.tatuparssinen.com/</loc></url>
+<url><loc>https://www.tatuparssinen.com/music</loc></url>
 <url><loc>https://www.tatuparssinen.com/about</loc></url>
 <url><loc>https://www.tatuparssinen.com/contact</loc></url>
 <url><loc>https://www.tatuparssinen.com/en/</loc></url>
+<url><loc>https://www.tatuparssinen.com/en/music</loc></url>
 <url><loc>https://www.tatuparssinen.com/en/about</loc></url>
 <url><loc>https://www.tatuparssinen.com/en/contact</loc></url>
 </urlset>

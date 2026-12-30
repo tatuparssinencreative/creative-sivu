@@ -70,3 +70,31 @@ footer .nappi{max-width:286px;margin:0 auto}
  .tekija,.yhteys{padding-top:32px}.yhteys .kuva{padding-top:56px}
  footer{padding-top:64px}footer .kolme>*{margin-bottom:32px}
 }
+/* Musiikki-sivu */
+h1.tunnus{line-height:1.17;letter-spacing:0}
+.musiikki .video img{height:100%;object-fit:cover}
+.musiikki .teksti h2{min-height:0}
+.valiotsikko{margin:88px 0 24px}
+.videot{display:grid;grid-template-columns:repeat(3,1fr);gap:40px var(--vali)}
+.videot a{color:#000;text-decoration:none}
+.videot .kuva{position:relative;display:block;aspect-ratio:16/9;background:#111;margin-bottom:12px}
+.videot img{height:100%;object-fit:cover}
+.videot .kuva:after{content:"\25B6";position:absolute;right:8px;bottom:8px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font:14px/36px sans-serif;text-align:center}
+.videot strong{display:block;font-weight:400;color:var(--korostus);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.videot a:hover .kuva{opacity:.85}
+.lisaa{margin-top:32px}
+.kysy{margin:72px auto 0;text-align:center}
+.kysy p{font:calc(18px + .3vw)/1.4 Marcellus,serif;max-width:32em;margin:0 auto 28px;text-wrap:balance}
+.kysy .nappi{max-width:286px;margin:0 auto}
+@media(max-width:767px){.videot{grid-template-columns:1fr;gap:32px}.valiotsikko{margin-top:32px}.musiikki .teksti{padding-top:28px!important}}
+.musa{--teksti:#000;--viiva:#282828}
+.musa.tumma{--tausta:#2a2829;--teksti:#ece8e4;--viiva:#b9b4b0}
+.musa,.musa nav a,.musa .kieli a,.musa .videot a{color:var(--teksti)}
+.musa nav a:hover,.musa nav a[aria-current]{border-color:var(--teksti)}
+.musa .kieli{border-color:var(--viiva)}
+.musa .valikko span{background:var(--teksti)}
+.musa .nappi.ohut{border-color:var(--viiva);color:var(--teksti)}
+nav a{white-space:nowrap}
+@media(min-width:768px) and (max-width:1000px){.logo{max-width:36vw}nav{gap:18px}}
+.musa h1.tunnus{font-size:calc(20.2px + .39vw)}
+.videot .rivi{display:block}.videot .osuus{font-style:italic;opacity:.72}
