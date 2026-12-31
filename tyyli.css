@@ -68,7 +68,7 @@ footer .nappi{max-width:286px;margin:0 auto}
  .kolme .teksti,.kolme section:nth-child(2) .teksti{padding:56px 0 48px}
  .esittely{padding-top:24px}.esittely h3{margin-top:32px}
  .tekija,.yhteys{padding-top:32px}.yhteys .kuva{padding-top:56px;width:auto}
- footer{padding-top:64px}footer .kolme>*{margin-bottom:32px}
+ footer{padding-top:64px}footer .kolme>*{margin-bottom:32px}footer .kolme>:empty{display:none}
 }
 /* Musiikki-sivu */
 h1.tunnus{line-height:1.17;letter-spacing:0}
