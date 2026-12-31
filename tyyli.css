@@ -85,7 +85,6 @@ h1.tunnus{line-height:1.17;letter-spacing:0}
 .lisaa{margin-top:32px}
 .kysy{margin:72px auto 0;text-align:center}
 .kysy p{font:calc(18px + .3vw)/1.4 Marcellus,serif;max-width:32em;margin:0 auto 28px;text-wrap:balance}
-.kysy .nappi{max-width:286px;margin:0 auto}
 @media(max-width:767px){.videot{grid-template-columns:1fr;gap:32px}.valiotsikko{margin-top:32px}.musiikki .teksti{padding-top:28px!important}}
 .musa{--teksti:#000;--viiva:#282828}
 .musa.tumma{--tausta:#2a2829;--teksti:#ece8e4;--viiva:#b9b4b0}
@@ -93,7 +92,6 @@ h1.tunnus{line-height:1.17;letter-spacing:0}
 .musa nav a:hover,.musa nav a[aria-current]{border-color:var(--teksti)}
 .musa .kieli{border-color:var(--viiva)}
 .musa .valikko span{background:var(--teksti)}
-.musa .nappi.ohut{border-color:var(--viiva);color:var(--teksti)}
 nav a{white-space:nowrap}
 @media(min-width:768px) and (max-width:1000px){.logo{max-width:36vw}nav{gap:18px}}
 .musa h1.tunnus{font-size:calc(20.2px + .39vw)}
