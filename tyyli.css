@@ -44,8 +44,8 @@ footer .nappi{max-width:286px;margin:0 auto}
 .tekija{display:grid;grid-template-columns:435px 385px;column-gap:159px;padding-top:146px}
 .tekija ul{margin:0 0 16px;padding-left:40px}.tekija li{margin-bottom:8px}
 .tekija li:last-child{margin-bottom:40px}
-.yhteys{display:grid;grid-template-columns:484px 435px;column-gap:209px;padding-top:52px}
-.yhteys h1{margin-bottom:29px}.yhteys .kuva{padding-top:181px}
+.yhteys{display:grid;grid-template-columns:484px 1fr;column-gap:6vw;padding-top:52px}
+.yhteys h1{margin-bottom:29px}.yhteys .kuva{padding-top:181px;width:305px;justify-self:end}
 .yhteys .nappi{display:inline-block;width:auto;padding:18px 32px;margin-top:24px}
 .yhteys .suoraan{color:#000}
 @media(max-width:1180px){.tekija,.yhteys{grid-template-columns:1fr 1fr;column-gap:6vw}}
@@ -67,7 +67,7 @@ footer .nappi{max-width:286px;margin:0 auto}
  .kolme>section{display:block}
  .kolme .teksti,.kolme section:nth-child(2) .teksti{padding:56px 0 48px}
  .esittely{padding-top:24px}.esittely h3{margin-top:32px}
- .tekija,.yhteys{padding-top:32px}.yhteys .kuva{padding-top:56px}
+ .tekija,.yhteys{padding-top:32px}.yhteys .kuva{padding-top:56px;width:auto}
  footer{padding-top:64px}footer .kolme>*{margin-bottom:32px}
 }
 /* Musiikki-sivu */
